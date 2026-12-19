@@ -50,3 +50,14 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #c95d77;
 }
+
+/* Fix foto hero kepotong di tampilan HP */
+@media (max-width: 768px) {
+  img[src*="buket-kupu"] {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 3 / 4 !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+  }
+}
