@@ -101,11 +101,11 @@
           </div>
         </div>
 
-        <!-- Sisi Kanan: Foto Produk Utama (di HP tampil di atas) -->
-        <div class="relative h-64 sm:h-80 md:h-auto md:min-h-[420px] overflow-hidden bg-pink-50 order-1 md:order-2">
+        <!-- Sisi Kanan: Foto Produk Utama (di HP tampil utuh di atas tanpa kepotong) -->
+        <div class="relative overflow-hidden bg-pink-50 order-1 md:order-2 md:min-h-[420px]">
           <img src="assets/buket-kupu.jpg"
                alt="Buket Kupu-Kupu Yubiee's"
-               class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+               class="w-full h-auto md:h-full md:object-cover block hover:scale-105 transition duration-500" />
         </div>
       </div>
     </div>
@@ -287,3 +287,4 @@
   <script src="script.js"></script>
 </body>
 </html>
+```[cite: 3]
