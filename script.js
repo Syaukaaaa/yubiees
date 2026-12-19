@@ -1,4 +1,4 @@
-const WA_NUMBER = "6285748028598";
+const WA_NUMBER = "6285691686569";
 
 // Data Produk dengan foto asli yubiee's dari folder assets/
 const products = [
