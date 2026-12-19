@@ -50,22 +50,3 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #c95d77;
 }
-
-/* Fix foto hero & kotak pembungkusnya biar tidak kepotong di HP */
-@media (max-width: 768px) {
-  *:has(> img[src*="buket-kupu"]) {
-    height: auto !important;
-    min-height: 0 !important;
-    max-height: none !important;
-    overflow: visible !important;
-  }
-
-  img[src*="buket-kupu"] {
-    width: 100% !important;
-    height: auto !important;
-    min-height: 0 !important;
-    max-height: none !important;
-    object-fit: contain !important;
-    display: block !important;
-  }
-}
